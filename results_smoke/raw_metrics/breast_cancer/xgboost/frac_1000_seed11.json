@@ -1,0 +1,23 @@
+{
+  "auprc": 0.9949659316713368,
+  "auroc": 0.9923941798941799,
+  "balanced_accuracy": 0.939484126984127,
+  "class_counts_train_subset": "{\"0\": 127, \"1\": 214}",
+  "dataset": "breast_cancer",
+  "f1": 0.9420289855072463,
+  "full_train_size": 341,
+  "model": "xgboost",
+  "precision": 0.9848484848484849,
+  "recall": 0.9027777777777778,
+  "scarcity_fraction": 1.0,
+  "seed": 11,
+  "selected_params": "{\"colsample_bytree\": 0.9, \"learning_rate\": 0.1, \"max_depth\": 2, \"n_estimators\": 30, \"subsample\": 0.9}",
+  "target_classes": "[\"0\", \"1\"]",
+  "train_size": 341,
+  "validation_auprc": 0.9911534759859006,
+  "validation_auroc": 0.9862430396331477,
+  "validation_balanced_accuracy": 0.9602030789387488,
+  "validation_f1": 0.9640287769784173,
+  "validation_precision": 0.9852941176470589,
+  "validation_recall": 0.9436619718309859
+}

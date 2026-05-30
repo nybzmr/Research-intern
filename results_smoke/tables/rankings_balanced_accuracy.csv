@@ -1,0 +1,11 @@
+dataset,model,scarcity_fraction,balanced_accuracy_mean,rank
+breast_cancer,random_forest,0.25,0.9573412698412699,1.0
+breast_cancer,logistic_regression,0.25,0.9533730158730158,2.0
+breast_cancer,xgboost,0.25,0.9484126984126984,3.0
+breast_cancer,knn,0.25,0.9384920634920635,4.0
+breast_cancer,svm,0.25,0.9226190476190477,5.0
+breast_cancer,logistic_regression,1.0,0.9811507936507937,1.0
+breast_cancer,svm,1.0,0.9672619047619048,2.0
+breast_cancer,knn,1.0,0.9623015873015872,3.0
+breast_cancer,random_forest,1.0,0.9603174603174602,4.0
+breast_cancer,xgboost,1.0,0.939484126984127,5.0

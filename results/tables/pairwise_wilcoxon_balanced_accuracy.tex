@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrr}
+\toprule
+model\_a & model\_b & n\_pairs & mean\_difference\_a\_minus\_b & wilcoxon\_statistic & p\_value \\
+\midrule
+knn & logistic\_regression & 120 & -0.107797 & 11.000000 & 0.000000 \\
+knn & xgboost & 120 & -0.110262 & 26.000000 & 0.000000 \\
+knn & random\_forest & 120 & -0.079355 & 27.500000 & 0.000000 \\
+knn & svm & 120 & -0.098026 & 63.000000 & 0.000000 \\
+random\_forest & xgboost & 120 & -0.030907 & 849.000000 & 0.000000 \\
+svm & xgboost & 120 & -0.012236 & 1568.500000 & 0.000000 \\
+logistic\_regression & svm & 120 & 0.009771 & 1729.000000 & 0.000001 \\
+logistic\_regression & random\_forest & 120 & 0.028442 & 1823.500000 & 0.000002 \\
+random\_forest & svm & 120 & -0.018671 & 2543.500000 & 0.004435 \\
+logistic\_regression & xgboost & 120 & -0.002465 & 2840.000000 & 0.038554 \\
+\bottomrule
+\end{tabular}

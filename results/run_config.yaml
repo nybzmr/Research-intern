@@ -1,0 +1,122 @@
+project:
+  name: tabular_data_scarcity_robustness
+  output_dir: results
+  figures_dir: figures
+  reports_dir: reports
+
+data:
+  cache_dir: data/raw_cache
+  split:
+    test_size: 0.20
+    validation_size: 0.20
+    random_state: 2026
+  datasets:
+    - id: adult
+      source: url_csv
+      url: https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data
+      file_name: adult.data
+      sep: ","
+      header: null
+      skipinitialspace: true
+      na_values: ["?"]
+      target_column: income
+      columns:
+        - age
+        - workclass
+        - fnlwgt
+        - education
+        - education_num
+        - marital_status
+        - occupation
+        - relationship
+        - race
+        - sex
+        - capital_gain
+        - capital_loss
+        - hours_per_week
+        - native_country
+        - income
+      description: "UCI Adult income; mixed numeric/categorical features with missing values and class imbalance."
+      max_rows: 6000
+    - id: credit_g
+      source: url_csv
+      url: https://archive.ics.uci.edu/ml/machine-learning-databases/statlog/german/german.data
+      file_name: german.data
+      sep: "\\s+"
+      header: null
+      target_column: credit_risk
+      columns:
+        - status_checking
+        - duration_months
+        - credit_history
+        - purpose
+        - credit_amount
+        - savings
+        - employment_since
+        - installment_rate
+        - personal_status_sex
+        - other_debtors
+        - residence_since
+        - property
+        - age
+        - other_installment_plans
+        - housing
+        - existing_credits
+        - job
+        - people_liable
+        - telephone
+        - foreign_worker
+        - credit_risk
+      description: "UCI Statlog German Credit; small mixed numeric/categorical credit-risk dataset."
+      max_rows: null
+    - id: spambase
+      source: url_csv
+      url: https://archive.ics.uci.edu/ml/machine-learning-databases/spambase/spambase.data
+      file_name: spambase.data
+      sep: ","
+      header: null
+      target_column: -1
+      description: "UCI Spambase; medium-sized numeric binary classification dataset."
+      max_rows: null
+    - id: bank_marketing
+      source: url_csv
+      url: https://archive.ics.uci.edu/ml/machine-learning-databases/00222/bank.zip
+      file_name: bank.zip
+      archive_member: bank-full.csv
+      sep: ";"
+      header: 0
+      target_column: y
+      description: "UCI Bank Marketing; medium-sized mixed tabular dataset with class imbalance."
+      max_rows: 6000
+
+experiment:
+  scarcity_fractions: [1.0, 0.75, 0.50, 0.25, 0.10, 0.05]
+  seeds: [11, 23, 37, 51, 79]
+  primary_metric: balanced_accuracy
+  tune_metric: balanced_accuracy
+  max_tuning_configs: 3
+  class_weight: balanced
+  n_jobs: -1
+
+models:
+  logistic_regression:
+    C: [0.1, 1.0, 10.0]
+    penalty: [l2]
+  svm:
+    C: [0.5, 1.0, 2.0]
+    kernel: [rbf]
+    gamma: [scale]
+  random_forest:
+    n_estimators: [150, 250]
+    max_depth: [null, 8]
+    min_samples_leaf: [1, 3]
+  xgboost:
+    n_estimators: [80, 140]
+    max_depth: [2, 3]
+    learning_rate: [0.05, 0.10]
+    subsample: [0.9]
+    colsample_bytree: [0.9]
+  knn:
+    n_neighbors: [3, 5, 11, 21]
+    weights: [uniform, distance]
+    p: [1, 2]

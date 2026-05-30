@@ -1,0 +1,23 @@
+{
+  "auprc": 0.5170326487627058,
+  "auroc": 0.9167722371967655,
+  "balanced_accuracy": 0.8450134770889488,
+  "class_counts_train_subset": "{\"0\": 3179, \"1\": 421}",
+  "dataset": "bank_marketing",
+  "f1": 0.5619047619047619,
+  "full_train_size": 3600,
+  "model": "xgboost",
+  "precision": 0.42142857142857143,
+  "recall": 0.8428571428571429,
+  "scarcity_fraction": 1.0,
+  "seed": 37,
+  "selected_params": "{\"colsample_bytree\": 0.9, \"learning_rate\": 0.1, \"max_depth\": 2, \"n_estimators\": 140, \"subsample\": 0.9}",
+  "target_classes": "[\"no\", \"yes\"]",
+  "train_size": 3600,
+  "validation_auprc": 0.5565360876348504,
+  "validation_auroc": 0.9168022823619231,
+  "validation_balanced_accuracy": 0.8532939545536737,
+  "validation_f1": 0.5797101449275363,
+  "validation_precision": 0.43956043956043955,
+  "validation_recall": 0.851063829787234
+}

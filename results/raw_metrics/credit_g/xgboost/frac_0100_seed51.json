@@ -1,0 +1,23 @@
+{
+  "auprc": 0.5457311325650077,
+  "auroc": 0.7605357142857143,
+  "balanced_accuracy": 0.7011904761904761,
+  "class_counts_train_subset": "{\"0\": 42, \"1\": 18}",
+  "dataset": "credit_g",
+  "f1": 0.5794392523364486,
+  "full_train_size": 600,
+  "model": "xgboost",
+  "precision": 0.6595744680851063,
+  "recall": 0.5166666666666667,
+  "scarcity_fraction": 0.1,
+  "seed": 51,
+  "selected_params": "{\"colsample_bytree\": 0.9, \"learning_rate\": 0.05, \"max_depth\": 2, \"n_estimators\": 80, \"subsample\": 0.9}",
+  "target_classes": "[\"1\", \"2\"]",
+  "train_size": 60,
+  "validation_auprc": 0.5369629858101503,
+  "validation_auroc": 0.7045238095238096,
+  "validation_balanced_accuracy": 0.6392857142857143,
+  "validation_f1": 0.4864864864864865,
+  "validation_precision": 0.5294117647058824,
+  "validation_recall": 0.45
+}

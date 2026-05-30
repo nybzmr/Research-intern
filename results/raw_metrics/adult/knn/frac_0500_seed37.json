@@ -1,0 +1,23 @@
+{
+  "auprc": 0.6976363600052826,
+  "auroc": 0.8822636822534269,
+  "balanced_accuracy": 0.7449359804617914,
+  "class_counts_train_subset": "{\"0\": 1366, \"1\": 434}",
+  "dataset": "adult",
+  "f1": 0.6240601503759399,
+  "full_train_size": 3600,
+  "model": "knn",
+  "precision": 0.6831275720164609,
+  "recall": 0.5743944636678201,
+  "scarcity_fraction": 0.5,
+  "seed": 37,
+  "selected_params": "{\"n_neighbors\": 21, \"p\": 2, \"weights\": \"uniform\"}",
+  "target_classes": "[\"<=50K\", \">50K\"]",
+  "train_size": 1800,
+  "validation_auprc": 0.6869306367566824,
+  "validation_auroc": 0.8801252663524246,
+  "validation_balanced_accuracy": 0.7513075482662879,
+  "validation_f1": 0.633147113594041,
+  "validation_precision": 0.6854838709677419,
+  "validation_recall": 0.5882352941176471
+}

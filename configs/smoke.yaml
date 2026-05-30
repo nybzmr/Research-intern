@@ -1,0 +1,50 @@
+project:
+  name: tabular_data_scarcity_smoke
+  output_dir: results_smoke
+  figures_dir: figures_smoke
+  reports_dir: reports_smoke
+
+data:
+  cache_dir: data/openml_cache
+  split:
+    test_size: 0.20
+    validation_size: 0.20
+    random_state: 2026
+  datasets:
+    - id: breast_cancer
+      source: sklearn
+      sklearn_name: breast_cancer
+      description: "Wisconsin breast cancer; public numeric binary classification dataset."
+      max_rows: null
+
+experiment:
+  scarcity_fractions: [1.0, 0.25]
+  seeds: [11]
+  primary_metric: balanced_accuracy
+  tune_metric: balanced_accuracy
+  max_tuning_configs: 1
+  class_weight: balanced
+  n_jobs: -1
+
+models:
+  logistic_regression:
+    C: [1.0]
+    penalty: [l2]
+  svm:
+    C: [1.0]
+    kernel: [rbf]
+    gamma: [scale]
+  random_forest:
+    n_estimators: [50]
+    max_depth: [null]
+    min_samples_leaf: [1]
+  xgboost:
+    n_estimators: [30]
+    max_depth: [2]
+    learning_rate: [0.1]
+    subsample: [0.9]
+    colsample_bytree: [0.9]
+  knn:
+    n_neighbors: [3, 5]
+    weights: [uniform, distance]
+    p: [1, 2]

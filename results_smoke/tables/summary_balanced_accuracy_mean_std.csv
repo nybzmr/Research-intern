@@ -1,0 +1,11 @@
+dataset,model,scarcity_fraction,balanced_accuracy_mean_std
+breast_cancer,knn,0.25,0.938 +/- NA
+breast_cancer,logistic_regression,0.25,0.953 +/- NA
+breast_cancer,random_forest,0.25,0.957 +/- NA
+breast_cancer,svm,0.25,0.923 +/- NA
+breast_cancer,xgboost,0.25,0.948 +/- NA
+breast_cancer,knn,1.0,0.962 +/- NA
+breast_cancer,logistic_regression,1.0,0.981 +/- NA
+breast_cancer,random_forest,1.0,0.960 +/- NA
+breast_cancer,svm,1.0,0.967 +/- NA
+breast_cancer,xgboost,1.0,0.939 +/- NA

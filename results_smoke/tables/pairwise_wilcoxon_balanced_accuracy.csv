@@ -1,0 +1,11 @@
+model_a,model_b,n_pairs,mean_difference_a_minus_b,wilcoxon_statistic,p_value
+knn,logistic_regression,2,-0.016865079365079416,0.0,0.5
+logistic_regression,svm,2,0.022321428571428548,0.0,0.5
+logistic_regression,xgboost,2,0.02331349206349209,0.0,0.5
+random_forest,xgboost,2,0.014880952380952384,0.0,0.5
+knn,random_forest,2,-0.008432539682539708,1.0,1.0
+knn,svm,2,0.0054563492063491315,1.0,1.0
+knn,xgboost,2,0.0064484126984126755,1.0,1.0
+logistic_regression,random_forest,2,0.008432539682539708,1.0,1.0
+random_forest,svm,2,0.01388888888888884,1.0,1.0
+svm,xgboost,2,0.000992063492063544,1.0,1.0
